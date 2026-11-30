@@ -142,7 +142,7 @@
 <a href="https://instagram.com/paarjanya" target="_blank">
 <img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
 </a>  
-<a href="https://parjanya.vercel.app/blog" target="_blank">
+<a href="https://parjanyapandey.in/blog" target="_blank">
   <img src=https://img.shields.io/badge/blog-000?style=for-the-badge&logo=rss&logoColor=white alt=blog style="margin-bottom: 5px;"/>
 </a>
 </div>  
