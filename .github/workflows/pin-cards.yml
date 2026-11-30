@@ -1,0 +1,33 @@
+name: Refresh project cards
+on:
+  schedule:
+    - cron: '0 3 * * *' # Daily
+  workflow_dispatch:
+permissions:
+  contents: write
+
+# The README embeds these SVGs from the repo, so they load instantly instead of
+# waiting on a cold serverless start that GitHub's image proxy times out on.
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download cards
+        run: |
+          mkdir -p cards
+          for pair in Jrap-bit/phoenix-dtn Jrap-bit/transfer-aware-dupgt Jrap-bit/sanctum Jrap-bit/CoffeeChain \
+                      Jrap-bit/CipherGuard Jrap-bit/TuneLink Jrap-bit/MalwareGuard MrDXTR/MetroDeals \
+                      Jrap-bit/Attendance-System Akshat7274/v6_main_site; do
+            user=${pair%/*}; repo=${pair#*/}
+            # --fail plus a temp file: a failed fetch keeps yesterday's card instead of committing an error
+            curl -sSL --fail --retry 3 --retry-delay 5 -o "cards/$repo.tmp" \
+              "https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=$user&repo=$repo&theme=dark&hide_border=true" \
+              && grep -q '<svg' "cards/$repo.tmp" && mv "cards/$repo.tmp" "cards/$repo.svg" || rm -f "cards/$repo.tmp"
+          done
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards
+          if ! git diff --cached --quiet; then git commit -m "Refresh project cards" && git push; fi

@@ -1,63 +1,71 @@
 ![Header](./github-header-image.png)
-### <div align="left">👨‍💼 Product Manager with a passion for building impactful security solutions!</div>  
+### <div align="left">👋 Hey! I'm Parjanya: building secure digital experiences at the intersection of product and code.</div>
 
-🔐 Former IBM APM, led integrations for QRadar SIEM with top-tier cybersecurity vendors.
+🎓 Currently pursuing an **M.E. in Software Systems at BITS Pilani**.
 
-⚙️ Cybersecurity and SIEM enthusiast, bridging gaps between customers and technology.
+🔐 Previously **Associate Product Manager at IBM**, leading QRadar SIEM integrations with third-party security vendors.
 
-🐍 Python & C++ practitioner, automating and enhancing security workflows.
+🛠️ Developer turned product thinker, working across cybersecurity, software and web development.
 
-🌐 Web development hobbyist, turning code into captivating interfaces.  
+🧪 Lately building research-style systems: delay-tolerant networking, cross-domain recommenders and local-first AI tools.
 
-🎨 Adobe Photoshop and Illustrator apprentice, painting pixels with precision.  
+🎨 Designing with Figma, Photoshop and Illustrator; writing stories and poems on my blog.
 
-📝 Creative writer in the making, penning tales of tech and imagination.  
-  
-
-⚡ Fun fact: Tabs >>> Spaces  
-  
-
-#### 🚀 Infatuated with programming, I'm always hungry to learn and dive into exhilarating tech ventures. Ready to code the next chapter of innovation! 💻🌟  
-  
+⚡ Fun fact: Tabs >>> Spaces
 
 <br/>
 
-<div align = 'center' >
-  <h2> Click Here To See My Resume </h2>
- <a href="https://drive.google.com/file/d/1Ldv4SGamUgnLpv7WK74syVsKpBCW6u1I/view?usp=sharing" target="_blank">
- <img src="https://img.shields.io/badge/resume-000000?style=for-the-badge&logo=resume&logoColor=white" width="130" height="50" />
- </a>
+<div align="center">
+ <a href="https://parjanya.vercel.app/portfolio" target="_blank"><img src="https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="40" /></a>
+ <a href="https://parjanya.vercel.app/Resources/cv.pdf" target="_blank"><img src="https://img.shields.io/badge/resume-000000?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" height="40" /></a>
+ <a href="https://parjanya.vercel.app/blog" target="_blank"><img src="https://img.shields.io/badge/blog-000000?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" height="40" /></a>
 </div>
 
 ## My Projects
 <h4 align = 'center'>The things I have learned and practiced all in one place </h4>
-<div align = 'center'>
-  <a href="https://github.com/Jrap-bit/CoffeeChain">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=jrap-bit&repo=CoffeeChain&theme=dark&hide_border=true" />
+<div align='center'>
+ <a href="https://github.com/Jrap-bit/phoenix-dtn">
+ <img src="./cards/phoenix-dtn.svg" />
  </a>
-  
- <a href="https://github.com/Jrap-bit/TuneLink">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=jrap-bit&repo=TuneLink&theme=dark&hide_border=true" />
+
+ <a href="https://github.com/Jrap-bit/transfer-aware-dupgt">
+ <img src="./cards/transfer-aware-dupgt.svg" />
+ </a>
+</div>
+<div align='center'>
+ <a href="https://github.com/Jrap-bit/sanctum">
+ <img src="./cards/sanctum.svg" />
+ </a>
+
+ <a href="https://github.com/Jrap-bit/CoffeeChain">
+ <img src="./cards/CoffeeChain.svg" />
  </a>
 </div>
 <div align='center'>
  <a href="https://github.com/Jrap-bit/CipherGuard">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=Jrap-bit&repo=CipherGuard&theme=dark&hide_border=true" />
+ <img src="./cards/CipherGuard.svg" />
+ </a>
+
+ <a href="https://github.com/Jrap-bit/TuneLink">
+ <img src="./cards/TuneLink.svg" />
+ </a>
+</div>
+<div align='center'>
+ <a href="https://github.com/Jrap-bit/MalwareGuard">
+ <img src="./cards/MalwareGuard.svg" />
  </a>
 
  <a href="https://github.com/MrDXTR/MetroDeals">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=MrDXTR&repo=MetroDeals&theme=dark&hide_border=true" />
+ <img src="./cards/MetroDeals.svg" />
  </a>
 </div>
 <div align='center'>
  <a href="https://github.com/Jrap-bit/Attendance-System">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=Jrap-bit&repo=Attendance-System&theme=dark&hide_border=true" />
+ <img src="./cards/Attendance-System.svg" />
  </a>
-<a href="https://github.com/Jrap-bit/MalwareGuard">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=Jrap-bit&repo=MalwareGuard&theme=dark&hide_border=true" />
- </a>
+
  <a href="https://github.com/Akshat7274/v6_main_site">
- <img src="https://github-readme-stats-jrap-bit.vercel.app/api/pin/?username=Akshat7274&repo=v6_main_site&theme=dark&hide_border=true" />
+ <img src="./cards/v6_main_site.svg" />
  </a>
 </div>
 <hr>
@@ -80,6 +88,10 @@
 ## Frameworks, Platforms & Libraries
 <div align="center">
 <a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" height="35" /></a>  
+<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" height="35" /></a>
+<a href="https://tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/tailwind_css-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" height="35" /></a>
+<a href="https://trpc.io/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white" alt="tRPC" height="35" /></a>
+<a href="https://www.prisma.io/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" height="35" /></a>
 <a href="https://reactrouter.com/en/main" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" height="35" /></a>
 <a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" height="35" /></a>  
 <a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" height="35" /></a>  
@@ -100,12 +112,13 @@
 <a href="https://www.kali.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" height="35" /></a>  
 <a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" height="35" /></a>  
 <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white" alt="Illustrator" height="35" /></a>  
-<a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)" alt="Photoshop" height="35" /></a>  
+<a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt="Photoshop" height="35" /></a>  
 <a href="https://www.canva.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" height="35" /></a>  
 <a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" height="35" /></a> 
 <a href="https://app.powerbi.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=white" alt="PowerBI" height="35" /></a> 
 <a href="https://www.notion.so/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" height="35" /></a>
-<a href="https://www.selenium.dev/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" height="35"/></a>
+<a href="https://www.atlassian.com/software/jira" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" height="35" /></a>
+<a href="https://www.selenium.dev/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/-selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" height="35"/></a>
 
 
 </div>
@@ -117,8 +130,8 @@
 <a href="https://github.com/Jrap-bit" target="_blank">
 <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
 </a>
-<a href="https://twitter.com/paarjanya" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
+<a href="https://x.com/paarjanya" target="_blank">
+<img src=https://img.shields.io/badge/X-%23000000.svg?&style=for-the-badge&logo=x&logoColor=white alt=X style="margin-bottom: 5px;" />
 </a>
 <a href="https://linkedin.com/in/parjanyapandey" target="_blank">
 <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
@@ -129,8 +142,8 @@
 <a href="https://instagram.com/paarjanya" target="_blank">
 <img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
 </a>  
-<a href="https://elliott1022.wixsite.com/ephemeris" target="_blank">
-  <img src=https://img.shields.io/badge/wix-000?style=for-the-badge&logo=wix&logoColor=white alt=wix style="margin-bottom: 5px;"/>
+<a href="https://parjanya.vercel.app/blog" target="_blank">
+  <img src=https://img.shields.io/badge/blog-000?style=for-the-badge&logo=rss&logoColor=white alt=blog style="margin-bottom: 5px;"/>
 </a>
 </div>  
   
@@ -147,14 +160,7 @@
 - [Stay](https://parjanya.vercel.app/blog/stay)
 <!-- BLOG-POST-LIST:END -->  
 
-<br/>  
+<br/>
 
-<div align="center" style="display: flex; justify-content: center; align-items: flex-start; gap: 20px; flex-wrap: wrap;">
-
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=kmrbww6ac6a72dylxm3w375fu&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kmrbww6ac6a72dylxm3w375fu&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false" alt="Spotify Profile" style="height: 400px; object-fit: cover;"/>
-  </a>
-
-</div>
 
 <br />
